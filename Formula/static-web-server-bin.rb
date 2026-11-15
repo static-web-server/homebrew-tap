@@ -2,7 +2,7 @@
 # frozen_string_literal: true
 
 class StaticWebServerBin < Formula
-  version '2.44.2'
+  version '2.44.3'
   desc 'A cross-platform, high-performance and asynchronous web server for static files-serving.'
   homepage 'https://static-web-server.net/'
   license any_of: ['MIT', 'Apache-2.0']
@@ -12,7 +12,7 @@ class StaticWebServerBin < Formula
   on_macos do
     if Hardware::CPU.intel?
       url "https://github.com/static-web-server/static-web-server/releases/download/v#{version}/static-web-server-v#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 '9e1be45f41f4a9057d9f3bd740157ef6239b7f1889dd95d9a855a2361cfb7299'
+      sha256 '0db04b0f885f7329ff229533d6d3ba300527e97fd81205d6bf5bd5ce9e1c7870'
 
       def install
         bin.install 'static-web-server'
@@ -25,7 +25,7 @@ class StaticWebServerBin < Formula
 
     if Hardware::CPU.arm?
       url "https://github.com/static-web-server/static-web-server/releases/download/v#{version}/static-web-server-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 '40b35f6c3d6a503ec4bc9182b1df047c2828d69f33c5d674d979ae53c3a3521d'
+      sha256 '23221b2dbd5f0e89fee8c614deb7995eaf81448a67e067f4adeadfff4fe292b4'
 
       def install
         bin.install 'static-web-server'
@@ -40,7 +40,7 @@ class StaticWebServerBin < Formula
   on_linux do
     if Hardware::CPU.intel?
       url "https://github.com/static-web-server/static-web-server/releases/download/v#{version}/static-web-server-v#{version}-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 'a65c31723bfae2db9fc8139ec060feae7d15a6951e0b41ec83e61542bf77a471'
+      sha256 'fb996f02936fc795026ae63b7027b9ab00b5389ff3a760f2ae2f3ca9a4a029b5'
 
       def install
         bin.install 'static-web-server'
@@ -53,7 +53,7 @@ class StaticWebServerBin < Formula
 
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
       url "https://github.com/static-web-server/static-web-server/releases/download/v#{version}/static-web-server-v#{version}-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "512a7230b6c369265d7475821c3245b1b0179f6e34ae9e1c7090c407a2f4e3d2"
+      sha256 "235938a683697fe267e3f26696d516622db77d8317c344542a22861fd7da0da1"
 
       def install
         bin.install 'static-web-server'
